@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h3>Explore Trending Technology Courses</h3>
+
+<form method="get">
+
+  <input type="text"
+         name="q"
+         placeholder="Search courses (AI, ML, Cybersecurity, etc.)"
+         value="{{ search }}"
+         class="search-box">
+
+  <select name="category" class="filter-box">
+    <option value="">All Categories</option>
+    <option value="AI" {% if selected_category=="AI" %}selected{% endif %}>Artificial Intelligence</option>
+    <option value="ML" {% if selected_category=="ML" %}selected{% endif %}>Machine Learning</option>
+    <option value="Data" {% if selected_category=="Data" %}selected{% endif %}>Data & Analytics</option>
+    <option value="Security" {% if selected_category=="Security" %}selected{% endif %}>Cybersecurity</option>
+  </select>
+
+  <select name="difficulty" class="filter-box">
+    <option value="">All Levels</option>
+    <option value="Beginner" {% if selected_difficulty=="Beginner" %}selected{% endif %}>Beginner</option>
+    <option value="Intermediate" {% if selected_difficulty=="Intermediate" %}selected{% endif %}>Intermediate</option>
+    <option value="Advanced" {% if selected_difficulty=="Advanced" %}selected{% endif %}>Advanced</option>
+  </select>
+
+  <button class="search-btn">Apply</button>
+
+</form>
+
+<br>
+
+{% if not courses %}
+  <p>No courses found for "{{ search }}".</p>
+{% endif %}
+
+<div class="grid">
+
+{% for id, c in courses.items() %}
+  <a class="card" href="/course/{{ id }}">
+
+    <h4>{{ c.name }}</h4>
+
+    <p>{{ c.about[:140] }}...</p>
+
+    <p><b>Level:</b> {{ c.difficulty }}</p>
+    <p><b>Duration:</b>
+  {{ c.duration
+      | replace("â€“", "-")
+      | replace("–", "-")
+      | replace("—", "-")
+  }}
+</p>
+
+
+
+    {% if c.career_roles %}
+      <p><b>Job Roles:</b> {{ c.career_roles[0] }}, {{ c.career_roles[1] }}...</p>
+    {% endif %}
+
+    <button>View Details</button>
+
+  </a>
+{% endfor %}
+
+</div>
+
+{% endblock %}
+
+
+
+
+

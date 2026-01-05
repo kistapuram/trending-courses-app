@@ -1,0 +1,188 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="course-box">
+
+  <h2>{{ course.name }}</h2>
+
+  <p><b>Difficulty Level:</b> {{ course.difficulty }}</p>
+
+  <p>{{ course.about }}</p>
+
+
+  {% if session.user_id %}
+  <form action="/favorite/{{ course_id }}" method="post">
+    <button class="resource-btn">⭐ Save to Favorites</button>
+  </form>
+  {% else %}
+  <p><a href="/login">Login to save this course ⭐</a></p>
+  {% endif %}
+
+
+
+  <!-- 💼 Career Roles -->
+  {% if course.career_roles %}
+  <h3>💼 Career Roles & Job Opportunities</h3>
+  <ul>
+    {% for role in course.career_roles %}
+      <li>{{ role }}</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+
+
+  <!-- 🧭 Roadmap -->
+  {% if course.roadmap %}
+  <h3>🧭 Learning Roadmap</h3>
+
+  {% if course.duration %}
+  <p><b>Estimated Duration:</b>
+    {{ course.duration
+      | replace("â€“","-")
+      | replace("–","-")
+      | replace("—","-")
+    }}
+  </p>
+  {% endif %}
+
+  <ol>
+    {% for step in course.roadmap %}
+      <li>{{ step }}</li>
+    {% endfor %}
+  </ol>
+  {% endif %}
+
+
+
+  <!-- 🎯 Learning Outcomes -->
+  {% if course.learning_outcomes %}
+  <h3>🎯 Learning Outcomes</h3>
+  <ul>
+    {% for lo in course.learning_outcomes %}
+      <li>{{ lo }}</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+
+
+  <!-- 🛠️ Tools -->
+  {% if course.tools_used %}
+  <h3>🛠️ Tools & Technologies</h3>
+  <ul>
+    {% for t in course.tools_used %}
+      <li>{{ t }}</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+
+
+  <!-- 🧠 Projects -->
+  {% if course.projects %}
+  <h3>🧠 Real-World Projects</h3>
+  <ol>
+    {% for p in course.projects %}
+      <li>{{ p }}</li>
+    {% endfor %}
+  </ol>
+  {% endif %}
+
+
+
+  <!-- 👥 Target Audience -->
+  {% if course.target_audience %}
+  <h3>👥 Who Can Learn?</h3>
+  <ul>
+    {% for p in course.target_audience %}
+      <li>{{ p }}</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+
+
+  <!-- 💰 Salary -->
+  {% if course.salary_range %}
+  <h3>💰 Salary Range</h3>
+  <ul>
+    {% for country, salary in course.salary_range.items() %}
+      <li>{{ country }} — {{ salary }}</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+
+
+  <!-- 🚀 Demand -->
+  {% if course.demand_insight %}
+  <h3>🚀 Industry Demand Insight</h3>
+  <p>{{ course.demand_insight }}</p>
+  {% endif %}
+
+
+
+  <!-- 📈 Popularity Trend -->
+  <h3>📈 Popularity Trend</h3>
+  <div class="chart-box">
+    {{ trend_plot | safe }}
+  </div>
+
+
+
+  <!-- 📚 Resources -->
+  {% if course.resources %}
+  <h3>📚 Best Learning Resources</h3>
+
+  <div class="resource-buttons">
+    {% for r in course.resources %}
+      {% if r.url %}
+        <a class="resource-btn" href="{{ r.url }}" target="_blank">
+          {{ r.name }}
+        </a>
+      {% endif %}
+    {% endfor %}
+  </div>
+  {% endif %}
+
+
+
+  <!-- 🌍 Countries -->
+  <h3>🌍 Top Countries — Students Enrolled</h3>
+  <div class="chart-box">
+    {{ plot_div | safe }}
+  </div>
+
+</div>
+
+
+
+<style>
+.chart-box {
+  max-width: 900px;
+  margin: 18px auto;
+  padding: 10px;
+  border-radius: 18px;
+  background: #0f172a;
+  border: 1px solid #1f2937;
+  box-shadow: 0 10px 22px rgba(0,0,0,.35);
+  overflow: hidden;
+}
+
+.chart-box .plotly-graph-div,
+.chart-box .plot-container {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+.chart-box .plotly-graph-div {
+  height: 340px !important;
+}
+</style>
+
+{% endblock %}
+
+
+
+

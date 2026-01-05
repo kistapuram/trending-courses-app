@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>⭐ Your Favorite Courses</h2>
+
+{% if not favorites %}
+  <p>You have not saved any courses yet.</p>
+{% endif %}
+
+<div class="grid">
+
+  {% for id, c in favorites.items() %}
+  
+    <a class="card" href="/course/{{ id }}">
+
+      <h4>{{ c.name }}</h4>
+
+      <p>{{ c.about[:140] }}...</p>
+
+      <p><b>Level:</b> {{ c.difficulty }}</p>
+      <p><b>Duration:</b> {{ c.duration }}</p>
+
+      <button>View Details</button>
+
+    </a>
+
+  {% endfor %}
+
+</div>
+
+{% endblock %}
+

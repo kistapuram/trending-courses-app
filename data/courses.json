@@ -1,0 +1,384 @@
+{
+  "data_science": {
+    "name": "Data Science",
+    "category": "Data",
+    "difficulty": "Intermediate",
+    "about": "Data Science extracts insights from structured and unstructured data using statistics, programming, and ML.",
+    "duration": "6-8 months",
+
+    "learning_outcomes": [
+      "Understand statistics, probability and data preprocessing",
+      "Perform exploratory data analysis using Python and SQL",
+      "Build predictive ML models and evaluate performance",
+      "Communicate insights using dashboards and reports"
+    ],
+
+    "tools_used": [
+      "Python","NumPy","Pandas","Matplotlib","Seaborn","Power BI","Tableau","SQL"
+    ],
+
+    "projects": [
+      "Customer Churn Analysis",
+      "Sales Forecasting Dashboard",
+      "Healthcare Risk Prediction (Capstone)"
+    ],
+
+    "target_audience": [
+      "Students preparing for data careers",
+      "Beginners entering analytics",
+      "Professionals transitioning into data roles"
+    ],
+
+    "salary_range": {
+      "India": "₹4 – ₹12 LPA",
+      "USA": "$70k – $130k / year"
+    },
+
+    "demand_insight": "Demand for data professionals continues to grow across finance, healthcare, e-commerce, research and consulting sectors.",
+
+    "career_roles": [
+      "Data Scientist","Data Analyst","Business Intelligence Analyst","Data Engineer"
+    ],
+
+    "roadmap": [
+      "Python & Statistics",
+      "Data Wrangling & Visualization",
+      "Machine Learning & Projects"
+    ],
+
+    "resources": [
+      {"name": "IBM Data Science — Coursera","url": "https://www.coursera.org/professional-certificates/ibm-data-science"},
+      {"name": "Kaggle Micro-Courses","url": "https://www.kaggle.com/learn"},
+      {"name": "Hands-On Machine Learning — Aurélien Géron","url": "https://www.oreilly.com/library/view/hands-on-machine-learning/9781492032632/"}
+    ],
+
+    "top_countries": {
+      "USA": 120000,"India": 110000,"UK": 45000,"Canada": 38000,"Germany": 36000,
+      "Australia": 29000,"France": 24000,"Brazil": 20000,"Japan": 18000,"Spain": 16000
+    },
+
+    "popularity_trend": { "2021": 65,"2022": 72,"2023": 80,"2024": 88 }
+  },
+
+
+
+  "machine_learning": {
+    "name": "Machine Learning",
+    "category": "ML",
+    "difficulty": "Advanced",
+    "about": "Machine Learning enables systems to learn patterns from data and make predictions automatically.",
+    "duration": "7-9 months",
+
+    "learning_outcomes": [
+      "Build supervised and unsupervised ML models",
+      "Apply feature engineering and model tuning",
+      "Work with structured and unstructured datasets",
+      "Deploy ML models using basic MLOps principles"
+    ],
+
+    "tools_used": [
+      "Python","Scikit-Learn","TensorFlow","PyTorch","Matplotlib","Docker","Git"
+    ],
+
+    "projects": [
+      "Credit Card Fraud Detection",
+      "House Price Prediction",
+      "ML API Deployment (Capstone)"
+    ],
+
+    "target_audience": [
+      "Computer science students",
+      "Data science learners",
+      "Engineers preparing for ML roles"
+    ],
+
+    "salary_range": {
+      "India": "₹6 – ₹18 LPA",
+      "USA": "$90k – $160k / year"
+    },
+
+    "demand_insight": "ML engineers are highly demanded in AI-driven startups, fintech, healthcare analytics, research and automation companies.",
+
+    "career_roles": [
+      "Machine Learning Engineer","ML Researcher","AI Engineer","Data Scientist (ML)"
+    ],
+
+    "roadmap": [
+      "Probability & Linear Algebra",
+      "Supervised & Unsupervised ML",
+      "Model Deployment & MLOps"
+    ],
+
+    "resources": [
+      {"name": "Andrew Ng — Coursera ML","url": "https://www.coursera.org/learn/machine-learning"},
+      {"name": "Fast.ai Practical Deep Learning","url": "https://course.fast.ai/"},
+      {"name": "Google Machine Learning Crash Course","url": "https://developers.google.com/machine-learning/crash-course"}
+    ],
+
+    "top_countries": {
+      "USA": 150000,"India": 130000,"UK": 50000,"Germany": 40000,"Canada": 35000,
+      "France": 30000,"Australia": 27000,"Brazil": 22000,"Japan": 20000,"Italy": 16000
+    },
+
+    "popularity_trend": { "2021": 70,"2022": 78,"2023": 84,"2024": 92 }
+  },
+
+
+
+  "artificial_intelligence": {
+    "name": "Artificial Intelligence",
+    "category": "AI",
+    "difficulty": "Advanced",
+    "about": "Artificial Intelligence focuses on intelligent systems capable of reasoning, learning, perception and decision-making.",
+    "duration": "8-10 months",
+
+    "learning_outcomes": [
+      "Understand AI problem solving and search techniques",
+      "Work with neural networks, NLP and CV systems",
+      "Apply deep learning to real-world AI applications",
+      "Understand ethics and safety in AI systems"
+    ],
+
+    "tools_used": [
+      "TensorFlow","PyTorch","OpenCV","NLTK","Keras","HuggingFace Transformers"
+    ],
+
+    "projects": [
+      "Chatbot NLP System",
+      "Face Recognition / Object Detection",
+      "AI Research Mini-Project (Capstone)"
+    ],
+
+    "target_audience": [
+      "AI engineering aspirants",
+      "Research & innovation enthusiasts",
+      "Developers entering deep learning fields"
+    ],
+
+    "salary_range": {
+      "India": "₹8 – ₹24 LPA",
+      "USA": "$110k – $180k / year"
+    },
+
+    "demand_insight": "AI engineers are in high demand across robotics, automation, healthcare diagnostics, defence research and autonomous systems.",
+
+    "career_roles": [
+      "AI Engineer","AI Research Scientist","Computer Vision Engineer","NLP Engineer"
+    ],
+
+    "roadmap": [
+      "Deep Learning Foundations",
+      "NLP / CV Specialization",
+      "AI Applications & Research"
+    ],
+
+    "resources": [
+      {"name": "AI — A Modern Approach","url": "https://aima.cs.berkeley.edu/"},
+      {"name": "MIT OCW — Artificial Intelligence","url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2020/"},
+      {"name": "DeepLearning.AI — AI for Everyone","url": "https://www.coursera.org/learn/ai-for-everyone"}
+    ],
+
+    "top_countries": {
+      "USA": 140000,"India": 125000,"UK": 52000,"Germany": 43000,"Canada": 39000,
+      "France": 31000,"Australia": 28000,"Japan": 26000,"Brazil": 21000,"Singapore": 17000
+    },
+
+    "popularity_trend": { "2021": 68,"2022": 75,"2023": 86,"2024": 94 }
+  },
+
+
+
+  "generative_ai": {
+    "name": "Generative AI",
+    "category": "AI",
+    "difficulty": "Advanced",
+    "about": "Generative AI creates new text, images, speech, and code using LLMs, Transformers and Diffusion models.",
+    "duration": "6-7 months",
+
+    "learning_outcomes": [
+      "Understand transformer and LLM architectures",
+      "Perform prompt engineering and fine-tuning",
+      "Build generative text and image workflows",
+      "Automate tasks using GenAI pipelines"
+    ],
+
+    "tools_used": [
+      "HuggingFace","LangChain","OpenAI / Gemini APIs",
+      "Pytorch","Vector Databases","RAG Pipelines"
+    ],
+
+    "projects": [
+      "Document Q&A Bot",
+      "AI Content Generator",
+      "Custom Fine-tuned LLM (Capstone)"
+    ],
+
+    "target_audience": [
+      "Developers entering the GenAI ecosystem",
+      "Students exploring LLM workflows",
+      "Automation & AI engineering aspirants"
+    ],
+
+    "salary_range": {
+      "India": "₹10 – ₹28 LPA",
+      "USA": "$120k – $200k / year"
+    },
+
+    "demand_insight": "GenAI engineers are in rapidly growing demand across automation, SaaS, research labs, startups and enterprise innovation teams.",
+
+    "career_roles": [
+      "Generative AI Engineer","LLM Engineer","Prompt Engineer","AI Automation Specialist"
+    ],
+
+    "roadmap": [
+      "Transformers & LLM Basics",
+      "Fine-tuning & Prompt Engineering",
+      "GenAI Projects & Automation"
+    ],
+
+    "resources": [
+      {"name": "DeepLearning.AI — Generative AI Specialization","url": "https://www.coursera.org/specializations/generative-ai-with-llms"},
+      {"name": "Google — Introduction to Generative AI","url": "https://www.cloudskillsboost.google/course_templates/536"},
+      {"name": "Hands-On LLMs with Python","url": "https://www.oreilly.com/library/view/building-llms-for/9781805120133/"}
+    ],
+
+    "top_countries": {
+      "USA": 160000,"India": 145000,"UK": 60000,"Germany": 48000,"Canada": 42000,
+      "Japan": 35000,"France": 33000,"Australia": 31000,"UAE": 24000,"Netherlands": 20000
+    },
+
+    "popularity_trend": { "2021": 40,"2022": 55,"2023": 78,"2024": 96 }
+  },
+
+
+
+  "data_analytics": {
+    "name": "Data Analytics",
+    "category": "Data",
+    "difficulty": "Beginner",
+    "about": "Data Analytics focuses on analyzing business data to derive insights using statistics, SQL and dashboards.",
+    "duration": "5-6 months",
+
+    "learning_outcomes": [
+      "Understand business analytics fundamentals",
+      "Clean and analyze datasets using SQL and Excel",
+      "Create interactive dashboards and reports",
+      "Apply insights to real-world business scenarios"
+    ],
+
+    "tools_used": [
+      "Excel","SQL","Power BI","Tableau","Google Sheets","Python (Basics)"
+    ],
+
+    "projects": [
+      "Sales Dashboard Report",
+      "Marketing Campaign Analysis",
+      "Business Case Insights (Capstone)"
+    ],
+
+    "target_audience": [
+      "Beginners entering analytics",
+      "Non-programmers transitioning into data",
+      "Students preparing for analyst roles"
+    ],
+
+    "salary_range": {
+      "India": "₹3 – ₹8 LPA",
+      "USA": "$55k – $95k / year"
+    },
+
+    "demand_insight": "Data Analysts are highly valued in business operations, finance, consulting, SaaS and corporate strategy roles.",
+
+    "career_roles": [
+      "Data Analyst","Business Analyst","Reporting Analyst","Junior Data Scientist"
+    ],
+
+    "roadmap": [
+      "Excel / SQL / Spreadsheets",
+      "Dashboards & Visualization",
+      "Business Case Projects"
+    ],
+
+    "resources": [
+      {"name": "Google Data Analytics Certificate","url": "https://www.coursera.org/professional-certificates/google-data-analytics"},
+      {"name": "IBM Data Analyst Program","url": "https://www.coursera.org/professional-certificates/ibm-data-analyst"},
+      {"name": "SQL for Data Analytics — Udemy","url": "https://www.udemy.com/course/sql-for-data-analytics/"}
+    ],
+
+    "top_countries": {
+      "India": 135000,"USA": 130000,"UK": 50000,"Canada": 47000,"Australia": 38000,
+      "Germany": 36000,"France": 30000,"Singapore": 26000,"Brazil": 24000,"Spain": 22000
+    },
+
+    "popularity_trend": { "2021": 60,"2022": 68,"2023": 74,"2024": 81 }
+  },
+
+
+
+  "cybersecurity": {
+    "name": "Cybersecurity",
+    "category": "Security",
+    "difficulty": "Intermediate",
+    "about": "Cybersecurity focuses on protecting systems, networks and data through ethical hacking and risk defense.",
+    "duration": "7-8 months",
+
+    "learning_outcomes": [
+      "Understand networking and security fundamentals",
+      "Identify and mitigate security vulnerabilities",
+      "Use ethical hacking and penetration testing tools",
+      "Analyze and monitor security threats"
+    ],
+
+    "tools_used": [
+      "Kali Linux","Wireshark","Metasploit","Burp Suite","Nmap","Splunk"
+    ],
+
+    "projects": [
+      "Vulnerability Assessment Report",
+      "Network Security Monitoring",
+      "Ethical Hacking Lab (Capstone)"
+    ],
+
+    "target_audience": [
+      "Students entering security careers",
+      "Networking & IT professionals",
+      "Ethical hacking aspirants"
+    ],
+
+    "salary_range": {
+      "India": "₹5 – ₹14 LPA",
+      "USA": "$85k – $140k / year"
+    },
+
+    "demand_insight": "Cybersecurity remains one of the most critical technology sectors with rising demand across banking, telecom, cloud and defence.",
+
+    "career_roles": [
+      "Cybersecurity Analyst","Security Operations Engineer","Ethical Hacker","Network Security Specialist"
+    ],
+
+    "roadmap": [
+      "Networking & Linux Basics",
+      "Threat Analysis & Security Tools",
+      "Ethical Hacking & Monitoring"
+    ],
+
+    "resources": [
+      {"name": "Google Cybersecurity Certificate","url": "https://www.coursera.org/professional-certificates/google-cybersecurity"},
+      {"name": "Certified Ethical Hacker — EC-Council","url": "https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/"},
+      {"name": "CompTIA Security+","url": "https://www.comptia.org/certifications/security"}
+    ],
+
+    "top_countries": {
+      "USA": 155000,"India": 120000,"UK": 52000,"Canada": 49000,"Germany": 45000,
+      "Australia": 37000,"France": 34000,"Japan": 30000,"UAE": 26000,"South Korea": 21000
+    },
+
+    "popularity_trend": { "2021": 58,"2022": 66,"2023": 79,"2024": 87 }
+  }
+}
+
+
+
+
+
+
